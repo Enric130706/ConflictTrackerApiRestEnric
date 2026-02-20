@@ -1,5 +1,6 @@
 package com.backend.apirest.model;
 
+import com.backend.apirest.model.status.ConflictStatus;
 import jakarta.persistence.*;
 
 import java.time.LocalDate;
@@ -27,6 +28,7 @@ public class Conflict {
             inverseJoinColumns = @JoinColumn(name = "country_id")
     )
     private Set<com.backend.apirest.model.entity.Country> countries = new HashSet<>();
+
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }

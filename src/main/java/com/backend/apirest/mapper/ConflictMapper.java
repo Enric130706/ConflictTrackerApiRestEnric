@@ -11,6 +11,7 @@ import java.util.stream.Collectors;
 
 public class ConflictMapper {
 
+
     public static ConflictDto toDto(Conflict c) {
         if (c == null) return null;
         ConflictDto dto = new ConflictDto();

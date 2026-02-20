@@ -7,6 +7,7 @@ import com.backend.apirest.dto.ConflictUpdateDto;
 import java.util.List;
 import java.util.Optional;
 
+
 public interface ConflictServiceInterface {
     List<ConflictDto> findAll(String status);
     Optional<ConflictDto> findById(Long id);

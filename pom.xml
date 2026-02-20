@@ -18,6 +18,7 @@
 	<name>conflict-tracker</name>
 	<description>Conflict Tracker</description>
 
+
 	<properties>
 		<java.version>17</java.version>
 		<maven.compiler.release>${java.version}</maven.compiler.release>

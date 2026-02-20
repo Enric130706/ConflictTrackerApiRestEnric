@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/web/conflicts")
 public class ConflictWebController {
 
+
     private final ConflictServiceInterface conflictService;
 
     public ConflictWebController(ConflictServiceInterface conflictService) {

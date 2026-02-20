@@ -4,7 +4,7 @@ import com.backend.apirest.model.Conflict;
 import com.backend.apirest.model.entity.Country;
 import com.backend.apirest.model.Event;
 import com.backend.apirest.model.Faction;
-import com.backend.apirest.model.ConflictStatus;
+import com.backend.apirest.model.status.ConflictStatus;
 import com.backend.apirest.repository.ConflictRepository;
 import com.backend.apirest.repository.CountryRepository;
 import com.backend.apirest.repository.EventRepository;
@@ -51,12 +51,15 @@ public class DataInitializer implements CommandLineRunner {
             conflict.setStatus(ConflictStatus.ACTIVE);
             conflict.setDescription("Exemple del DataInitializer");
 
+
             Set<Country> countries = new HashSet<>();
             countries.add(and);
             countries.add(rus);
             conflict.setCountries(countries);
 
+
             conflict = conflictRepository.save(conflict);
+
 
             Faction faction = new Faction();
             faction.setName("Facció Ultra");
@@ -66,7 +69,9 @@ public class DataInitializer implements CommandLineRunner {
             supporters.add(col);
             faction.setSupportingCountries(supporters);
 
+
             factionRepository.save(faction);
+
 
             Event event = new Event();
             event.setEventDate(LocalDate.of(2024, 2, 1));
@@ -76,6 +81,7 @@ public class DataInitializer implements CommandLineRunner {
             eventRepository.save(event);
         }
     }
+
 
     private Country getOrCreateCountry(String code, String name) {
         Optional<Country> opt = countryRepository.findByCode(code);

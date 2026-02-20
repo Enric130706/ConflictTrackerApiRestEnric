@@ -13,6 +13,7 @@ import java.util.List;
 @RequestMapping("/api/v1/conflicts")
 public class ConflictController {
 
+
     private final ConflictServiceInterface conflictService;
 
     public ConflictController(ConflictServiceInterface conflictService) {

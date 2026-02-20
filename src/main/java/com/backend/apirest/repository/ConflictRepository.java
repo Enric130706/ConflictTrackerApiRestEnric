@@ -1,10 +1,11 @@
 package com.backend.apirest.repository;
 
 import com.backend.apirest.model.Conflict;
-import com.backend.apirest.model.ConflictStatus;
+import com.backend.apirest.model.status.ConflictStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
+
 
 public interface ConflictRepository extends JpaRepository<Conflict, Long> {
     List<Conflict> findByStatus(ConflictStatus status);

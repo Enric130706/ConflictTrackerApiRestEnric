@@ -10,6 +10,7 @@ public class ConflictCreateDto {
     private String description;
     private List<String> countryCodes;
 
+
     public String getName() { return name; }
     public void setName(String name) { this.name = name; }
     public LocalDate getStartDate() { return startDate; }

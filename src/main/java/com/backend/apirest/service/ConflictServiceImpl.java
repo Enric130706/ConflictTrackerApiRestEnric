@@ -6,7 +6,7 @@ import com.backend.apirest.dto.ConflictUpdateDto;
 import com.backend.apirest.mapper.ConflictMapper;
 import com.backend.apirest.model.Conflict;
 import com.backend.apirest.model.entity.Country;
-import com.backend.apirest.model.ConflictStatus;
+import com.backend.apirest.model.status.ConflictStatus;
 import com.backend.apirest.repository.ConflictRepository;
 import com.backend.apirest.repository.CountryRepository;
 import jakarta.transaction.Transactional;
@@ -15,12 +15,15 @@ import org.springframework.stereotype.Service;
 import java.util.*;
 import java.util.stream.Collectors;
 
+
 @Service
 @Transactional
 public class ConflictServiceImpl implements ConflictServiceInterface {
 
+
     private final ConflictRepository conflictRepository;
     private final CountryRepository countryRepository;
+
 
     public ConflictServiceImpl(ConflictRepository conflictRepository, CountryRepository countryRepository) {
         this.conflictRepository = conflictRepository;

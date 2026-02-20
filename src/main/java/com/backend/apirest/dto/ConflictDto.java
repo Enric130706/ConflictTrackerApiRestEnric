@@ -3,6 +3,7 @@ package com.backend.apirest.dto;
 import java.time.LocalDate;
 import java.util.List;
 
+
 public class ConflictDto {
     private Long id;
     private String name;

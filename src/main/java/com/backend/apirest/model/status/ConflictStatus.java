@@ -1,4 +1,5 @@
-package com.backend.apirest.model;
+package com.backend.apirest.model.status;
+
 
 public enum ConflictStatus {
     ACTIVE,
