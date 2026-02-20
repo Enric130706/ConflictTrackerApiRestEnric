@@ -1,0 +1,9 @@
+INSERT INTO COUNTRY (CODE, NAME) VALUES ('ESP', 'Espanya');
+INSERT INTO COUNTRY (CODE, NAME) VALUES ('FR', 'França');
+INSERT INTO COUNTRY (CODE, NAME) VALUES ('ARG', 'Argentina');
+
+INSERT INTO CONFLICT (NAME, START_DATE, STATUS, DESCRIPTION) VALUES ('Gran Guerra', '2005-03-08', 'FROZEN', 'La Gran Guerra va ser un conflicte molt important');
+
+INSERT INTO EVENT (EVENT_DATE, LOCATION, DESCRIPTION) VALUES ('2005-04-11', 'Badalona', 'La invasió de Badalona va ser molt ferotge');
+
+INSERT INTO FACTION (NAME, CONFLICT_ID) VALUES ('Los Fruises', '1');
