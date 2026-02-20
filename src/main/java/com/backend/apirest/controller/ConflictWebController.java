@@ -2,7 +2,7 @@ package com.backend.apirest.controller;
 
 import com.backend.apirest.dto.ConflictCreateDto;
 import com.backend.apirest.model.Conflict;
-import com.backend.apirest.service.ConflictService;
+import com.backend.apirest.service.ConflictServiceInterface;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
@@ -11,9 +11,9 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/web/conflicts")
 public class ConflictWebController {
 
-    private final ConflictService conflictService;
+    private final ConflictServiceInterface conflictService;
 
-    public ConflictWebController(ConflictService conflictService) {
+    public ConflictWebController(ConflictServiceInterface conflictService) {
         this.conflictService = conflictService;
     }
     @GetMapping

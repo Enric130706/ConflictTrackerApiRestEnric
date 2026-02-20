@@ -9,7 +9,6 @@ import com.backend.apirest.model.entity.Country;
 import com.backend.apirest.model.ConflictStatus;
 import com.backend.apirest.repository.ConflictRepository;
 import com.backend.apirest.repository.CountryRepository;
-import com.backend.apirest.service.ConflictService;
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 
@@ -18,7 +17,7 @@ import java.util.stream.Collectors;
 
 @Service
 @Transactional
-public class ConflictServiceImpl implements ConflictService {
+public class ConflictServiceImpl implements ConflictServiceInterface {
 
     private final ConflictRepository conflictRepository;
     private final CountryRepository countryRepository;

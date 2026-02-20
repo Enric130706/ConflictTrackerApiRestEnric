@@ -1,7 +1,7 @@
 package com.backend.apirest.controller;
 
 import com.backend.apirest.dto.ConflictDto;
-import com.backend.apirest.service.ConflictService;
+import com.backend.apirest.service.ConflictServiceInterface;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,9 +11,9 @@ import java.util.List;
 @RequestMapping("/api/v1/countries")
 public class CountryController {
 
-    private final ConflictService conflictService;
+    private final ConflictServiceInterface conflictService;
 
-    public CountryController(ConflictService conflictService) {
+    public CountryController(ConflictServiceInterface conflictService) {
         this.conflictService = conflictService;
     }
 

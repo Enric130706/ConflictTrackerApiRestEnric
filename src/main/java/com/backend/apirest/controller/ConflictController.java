@@ -3,7 +3,7 @@ package com.backend.apirest.controller;
 import com.backend.apirest.dto.ConflictCreateDto;
 import com.backend.apirest.dto.ConflictDto;
 import com.backend.apirest.dto.ConflictUpdateDto;
-import com.backend.apirest.service.ConflictService;
+import com.backend.apirest.service.ConflictServiceInterface;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -13,9 +13,9 @@ import java.util.List;
 @RequestMapping("/api/v1/conflicts")
 public class ConflictController {
 
-    private final ConflictService conflictService;
+    private final ConflictServiceInterface conflictService;
 
-    public ConflictController(ConflictService conflictService) {
+    public ConflictController(ConflictServiceInterface conflictService) {
         this.conflictService = conflictService;
     }
     @GetMapping
